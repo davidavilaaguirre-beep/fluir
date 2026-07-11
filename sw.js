@@ -1,6 +1,6 @@
 /* Fluir service worker — offline-first (F3: la red nunca bloquea).
    Estrategia: precache del shell + stale-while-revalidate. */
-const CACHE = 'fluir-v1';
+const CACHE = 'fluir-v2';
 const SHELL = [
   './',
   './index.html',
